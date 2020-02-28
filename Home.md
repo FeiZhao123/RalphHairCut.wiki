@@ -4,4 +4,4 @@ Ralph HairCut is hairdressing salon app.We provide fashion hairdressing service 
 
 # Any Problem?
 
-If you find some bugs or have advice,please contact us:wlwdhhh@126.com
+If you find some bugs or have advice,please contact us:AlstonDominicqKhPoD@yahoo.com
